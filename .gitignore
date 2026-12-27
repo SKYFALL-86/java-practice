@@ -1,0 +1,14 @@
+# Compiled classes / build output
+out/
+target/
+build/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
