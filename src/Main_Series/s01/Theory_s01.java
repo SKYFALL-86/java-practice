@@ -1,6 +1,6 @@
 package Main_Series.s01;
 
-public class Theory {
+public class Theory_s01 {
     public static void main(String[] args) {
          /*--------------------------------------------------------------------------\
          |             Повторение и закрепление теории с типами в Java.              |
