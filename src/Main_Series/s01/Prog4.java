@@ -1,4 +1,4 @@
-package s01;
+package Main_Series.s01;
 
 public class Prog4 {
     static void BMO() {                                                // Basic Mathematical Operations

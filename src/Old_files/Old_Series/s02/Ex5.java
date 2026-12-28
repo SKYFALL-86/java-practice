@@ -1,4 +1,4 @@
-package s02;
+package Old_files.Old_Series.s02;
 
 import java.util.Arrays;
 

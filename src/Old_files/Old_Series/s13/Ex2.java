@@ -1,4 +1,4 @@
-package s13;
+package Old_files.Old_Series.s13;
 
 public class Ex2 {
     public class DicePair {
