@@ -11,7 +11,7 @@ public class Ex2 {
             }
         }
         System.out.print("ERROR\n> error code: ");
-        return 0;               // error code [0] means that we have a "0" in our triangle value.
+        return 0;               // "0" indicated that a triangle is invalid.
     }
 
     public static void main(String[] args) {
