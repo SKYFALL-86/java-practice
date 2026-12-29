@@ -2,6 +2,7 @@ package Main_Series.s03;
 
 public class Ex1 {
     static String aPermission(int age, boolean accompanied, boolean authorisation) {
+
         System.out.println("> " + age + "; " + accompanied + "; " + authorisation + ";");
         String result = "";
         if (age >= 18 && accompanied == false && authorisation == false) {
@@ -21,6 +22,7 @@ public class Ex1 {
     }
 
     public static void main(String[] args) {
+
         System.out.println("""
                 =======================================================================
                                                     Ex1.
