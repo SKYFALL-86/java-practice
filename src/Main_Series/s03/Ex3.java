@@ -1,12 +1,12 @@
 package Main_Series.s03;
 
 public class Ex3 {
-    static String aPermission(boolean hasPermission, boolean paid) {
+    static String aPermission(boolean registered, boolean paid) {
 
-        System.out.println("> Permission status: [" + hasPermission + "]\n  Paid status: [" + paid + "]");
+        System.out.println("> Permission status: [" + registered + "]\n  Paid status: [" + paid + "]");
         String aAllowed = "> Access Allowed\n";
         String aDenied = "> Access Denied\n";
-        if (hasPermission && paid) {  // hasPermission == true && paid == true
+        if (registered && paid) {  // registered == true && paid == true
             return aAllowed;
         }
         return aDenied;
