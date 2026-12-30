@@ -34,6 +34,6 @@ public class Ex4 {
                 divisor++;
             }
         }
-        System.out.println(" ");
+        System.out.println();
     }
 }
