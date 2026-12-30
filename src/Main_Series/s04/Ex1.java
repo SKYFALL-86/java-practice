@@ -7,7 +7,9 @@ public class Ex1 {
         boolean b;
         r += i;                                  // r: 4
         r *= j + 2;                              // r: 28
-        b = (false != false) | !(true == true);  // b: (true != false) | !(false == false); false | false
+        b = (false != false) | !(true == true);  // b: (false != false) | !(true == true)
+                                                 //    false | !true
+                                                 //    false | false = false
         b = !b || (i++ >= --j);                  // b: b = true || i = 3 j = 5
         b ^= b;                                  // b: b = false
         r = i++ - j--;                           // r: -2
