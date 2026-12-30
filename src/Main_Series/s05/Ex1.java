@@ -1,0 +1,75 @@
+package Main_Series.s05;
+
+public class Ex1 {
+
+    public static void ex1a() {
+        int n = 5;
+        int sum = 0;                                // (a) sum = 4
+        while (n > 0) {
+            sum += n;
+            n--;
+        }
+        System.out.println(sum);
+    }
+
+    public static void ex1b() {
+        int n = 5;
+        int sum = 0;                                // (b) sum = 8
+        {
+            while (n > 0)
+                n--;
+            sum += n;
+        }
+        for (int i = 1; i < 10; i = 2 * i) sum += i;
+        System.out.println(sum);
+    }
+
+    public static void ex1c() {
+        int n = 5;
+        int sum = 0;                                // (c) sum = 0
+        while (n > 0) {
+            sum += --n;
+        }
+        System.out.println(sum);
+    }
+
+    public static void ex1d() {
+        int n = 5;
+        int sum = 0;                                // (d) sum = 5
+        while (n > 0) ;
+        {
+            sum += n;
+            n--;
+        }
+        System.out.println(sum);
+    }
+
+    public static void ex1e() {
+        int n = 5;
+        int m = 0;
+        int sum = 0;                                // (e) sum = 6
+        while (--n > 0) {
+            m = 0;
+            if (n == 3) continue;
+            while (m++ < n) sum += n;
+        }
+        while (m++ < 5) sum += 1;
+        System.out.println(sum);
+    }
+
+    public static void ex1f() {
+        int sum = 0;                                // (f) sum = 0
+        for (double y = 0.1; y != 1.0; y += 0.1)
+            sum++;
+        System.out.println(sum);
+    }
+
+    public static void main(String[] args) {
+        ex1a();
+        ex1b();
+        ex1c();
+        ex1d();
+        ex1e();
+        ex1f();
+    }
+}
