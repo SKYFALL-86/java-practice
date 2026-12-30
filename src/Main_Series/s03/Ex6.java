@@ -11,23 +11,19 @@ public class Ex6 {
         }
         System.out.println("""
                 =======================================================================
-                                                    Ex3.
+                                                    Ex6.
                 =======================================================================
                 """);
         System.out.println("> Program searching a maximum number." +
                 "\n  Values: [" + a + ", " + b + ", " + c + "]");
 
-        int r = 0;
+        int r = a;
         // TODO
-        if (a > b && a > c) {
-            r = a;
-        } else if (b > a && b > c) {
+        if (b > r) {
             r = b;
-        } else if (c > a && c > b) {
+        }
+        if (c > r) {
             r = c;
-        } else {
-            System.out.println("> Error");
-            System.out.println("\n=======================================================================");
         }
         System.out.println("> Maximum is: " + r);
         System.out.println("\n=======================================================================");
