@@ -11,28 +11,28 @@ public class Ex7 {
             String dayType = "";
             switch (day) {
                 case 1:
-                    dayType = "> Monday; Working day.";
+                    dayType = "Monday; Working day.";
                     break;
                 case 2:
-                    dayType = "> Tuesday; Working day.";
+                    dayType = "Tuesday; Working day.";
                     break;
                 case 3:
-                    dayType = "> Wednesday; Working day.";
+                    dayType = "Wednesday; Working day.";
                     break;
                 case 4:
-                    dayType = "> Thursday; Working day.";
+                    dayType = "Thursday; Working day.";
                     break;
                 case 5:
-                    dayType = "> Friday; Working day.";
+                    dayType = "Friday; Working day.";
                     break;
                 case 6:
-                    dayType = "> Saturday; Week-end.";
+                    dayType = "Saturday; Week-end.";
                     break;
                 case 7:
-                    dayType = "> Sunday; Week-end.";
+                    dayType = "Sunday; Week-end.";
                     break;
                 default:
-                    dayType = "> Invalid day number [1..7";
+                    dayType = "Invalid day number [1..7]";
             }
             return dayType;
         }
