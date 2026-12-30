@@ -4,7 +4,7 @@ public class Ex1 {
 
     public static void ex1a() {
         int n = 5;
-        int sum = 0;                                // (a) sum = 4
+        int sum = 0;                                // (a) sum = 15
         while (n > 0) {
             sum += n;
             n--;
@@ -14,7 +14,7 @@ public class Ex1 {
 
     public static void ex1b() {
         int n = 5;
-        int sum = 0;                                // (b) sum = 8
+        int sum = 0;                                // (b) sum = 15
         {
             while (n > 0)
                 n--;
@@ -26,7 +26,7 @@ public class Ex1 {
 
     public static void ex1c() {
         int n = 5;
-        int sum = 0;                                // (c) sum = 0
+        int sum = 0;                                // (c) sum = 10
         while (n > 0) {
             sum += --n;
         }
@@ -47,7 +47,7 @@ public class Ex1 {
     public static void ex1e() {
         int n = 5;
         int m = 0;
-        int sum = 0;                                // (e) sum = 6
+        int sum = 0;                                // (e) sum = 24
         while (--n > 0) {
             m = 0;
             if (n == 3) continue;
@@ -58,7 +58,7 @@ public class Ex1 {
     }
 
     public static void ex1f() {
-        int sum = 0;                                // (f) sum = 0
+        int sum = 0;                                // (f) sum = infinity
         for (double y = 0.1; y != 1.0; y += 0.1)
             sum++;
         System.out.println(sum);
