@@ -12,6 +12,7 @@ public class Ex3 {
         // Initialize the sum with the first term of the series: 1/0! = 1.
         double e = 1.0;
         // 'iterations' counts the number of terms added (excluding the initial 1).
+        // 1 → 1/1 → 1/2 → 1/6 → 1/24 → ...
         int nIterations = 0;
 
         // TODO
