@@ -35,7 +35,7 @@ public class Ex1 {
 
     public static void ex1d() {
         int n = 5;
-        int sum = 0;                                // (d) sum = 5
+        int sum = 0;                                // (d) sum =
         while (n > 0) ;
         {
             sum += n;
@@ -58,7 +58,7 @@ public class Ex1 {
     }
 
     public static void ex1f() {
-        int sum = 0;                                // (f) sum = infinity
+        int sum = 0;                                // (f) sum =
         for (double y = 0.1; y != 1.0; y += 0.1)
             sum++;
         System.out.println(sum);
