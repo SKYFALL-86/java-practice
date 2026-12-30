@@ -11,7 +11,7 @@ public class Ex5 {
         i = c;                   // i = 51
         z = 1 / 4;               // z = 0.0
         c = (char) (110 * d);    // c = 'B'
-        i = (byte) (f * 60);     // i = 288
+        i = (byte) (f * 60);     // i = 32
         i = (byte) f * 60;       // i = 240
         System.out.println(i);
     }
