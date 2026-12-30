@@ -26,14 +26,13 @@ public class Ex7 {
                     dayType = "> Friday; Working day.";
                     break;
                 case 6:
-                    dayType = "> Saturday; Weekend.";
+                    dayType = "> Saturday; Week-end.";
                     break;
                 case 7:
-                    dayType = "> Sunday; Weekend.";
+                    dayType = "> Sunday; Week-end.";
                     break;
                 default:
-                    dayType = "> Invalid day." +
-                            "  Please try again.";
+                    dayType = "> Invalid day number [1..7";
             }
             return dayType;
         }
